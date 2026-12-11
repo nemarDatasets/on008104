@@ -1,0 +1,20 @@
+{
+  "TaskDescription": "Participants completed an effort-based reward task in which they first exerted either low or high physical effort by repeatedly pressing a key, then selected one of two doors to obtain monetary feedback (win or loss). Feedback was predetermined and differed across conditions: a non-frustration condition with frequent rewards (80% wins) and a frustration condition with reduced rewards (40% wins, 60% losses), designed to induce frustrative non-reward. The task comprised 160 trials (80 per condition), with equal numbers of low- and high-effort trials.",
+  "Instructions": "Press the A key until the padlock unlocks. Then, pick the door that you think will get you a reward by pressing the left or right arrow key. After feedback is displayed, press the spacebar to begin the next trial.",
+  "InstitutionName": "University of Mons, Belgium",
+  "InstitutionalDepartmentName": "Cognitive Psychology and Neuropsychology Department",
+  "PowerLineFrequency": 50,
+  "ManufacturersModelName": "ActiveTwo",
+  "EEGReference": "CMS/DRL",
+  "Manufacturer": "BioSemi",
+  "CapManufacturer": "BioSemi",
+  "CapManufacturersModelName": "BioSemi 64-channel cap",
+  "EEGGround": "CMS/DRL",
+  "EEGPlacementScheme": "10-20 system",
+  "SoftwareFilters": "n/a",
+  "TaskName": "FNReffortstudy",
+  "EEGChannelCount": 64,
+  "RecordingType": "continuous",
+  "RecordingDuration": 2581,
+  "SamplingFrequency": 4096
+}
