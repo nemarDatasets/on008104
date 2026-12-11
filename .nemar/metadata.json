@@ -1,27 +1,59 @@
 {
   "version": "2.0",
-  "dataset_id": "on008104",
-  "source": "openneuro",
-  "source_id": "ds008104",
+  "pipeline_stage": "validated",
   "title": "FNR Effort Study EEG Dataset",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Nellia Bellaert, Federico Cassioli, Wan-Ling Tseng, Mandy Rossignol": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008104.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008104",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008104",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.8.0",
-  "recording_modality": [
+  "modalities": [
     "eeg"
   ],
-  "datatypes": [
-    "eeg"
-  ]
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".fdt",
+    ".json",
+    ".loc",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "Raw EEG recordings from 81 participants performing the Frustrative Effort Doors task, collected at the University of Mons, Belgium, in 2025. The dataset supports research on effort and frustration-related neural processes and is organized according to the EEG-BIDS standard.",
+  "methods_description": "Raw EEG was recorded while participants completed the Frustrative Effort Doors task. Data were collected in 2025 at the University of Mons, Belgium.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "effort"
+    },
+    {
+      "term": "frustration"
+    },
+    {
+      "term": "Frustrative Effort Doors task"
+    }
+  ],
+  "source_hash": "bc12b2356a4acaaded013b842ad142de11b1052b90f7e1291b9f2ccef6bbcc8e"
 }
